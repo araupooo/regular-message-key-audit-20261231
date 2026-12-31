@@ -1,4 +1,4 @@
-# MANIFEST_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/server-info-methods/manifest
+# REGULAR_MESSAGE_KEY_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/transactions/types/setregularkey
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: public_key, master_key, sequence, domain, revoked_flag, signature_field
+Cases: regular_key, message_key, disable_master, set_regular, clear_regular, key_rotation
