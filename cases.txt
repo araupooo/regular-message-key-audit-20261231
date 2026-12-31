@@ -1,0 +1,16 @@
+MANIFEST_AUDIT
+https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/server-info-methods/manifest
+public_key
+master_key
+sequence
+domain
+revoked_flag
+signature_field
+
+
+
+
+
+
+
+
